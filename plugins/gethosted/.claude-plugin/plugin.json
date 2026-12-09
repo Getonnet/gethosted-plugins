@@ -1,0 +1,19 @@
+{
+  "name": "gethosted",
+  "displayName": "gethosted.no",
+  "version": "1.0.0",
+  "description": "Check and register domain names, manage DNS and put a web app from GitHub online with gethosted.no. Your human pays from a link we email them.",
+  "author": {
+    "name": "Getonnet AS",
+    "url": "https://gethosted.no"
+  },
+  "homepage": "https://gethosted.no/en/docs/mcp",
+  "repository": "https://github.com/getonnet/gethosted-plugins",
+  "license": "MIT",
+  "keywords": ["domains", "dns", ".no", "deploy", "github", "mcp"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://gethosted.no/en/docs/mcp",
+  "network": {
+    "hosts": ["gethosted.no"]
+  }
+}
