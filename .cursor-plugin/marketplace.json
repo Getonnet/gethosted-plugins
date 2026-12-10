@@ -4,13 +4,13 @@
     "name": "Getonnet AS"
   },
   "metadata": {
-    "description": "The gethosted.no plugin for Cursor."
+    "description": "The GetHosted plugin for Cursor."
   },
   "plugins": [
     {
       "name": "gethosted",
       "source": "plugins/gethosted",
-      "description": "Check and register domain names, manage DNS and put a web app from GitHub online with gethosted.no."
+      "description": "Check and register domain names, manage DNS and put a web app from GitHub online with GetHosted."
     }
   ]
 }

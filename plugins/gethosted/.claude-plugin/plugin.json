@@ -1,8 +1,8 @@
 {
   "name": "gethosted",
-  "displayName": "gethosted.no",
-  "version": "1.0.0",
-  "description": "Check and register domain names, manage DNS and put a web app from GitHub online with gethosted.no. Your human pays from a link we email them.",
+  "displayName": "GetHosted",
+  "version": "1.0.1",
+  "description": "Check and register domain names, manage DNS and put a web app from GitHub online with GetHosted. Your human pays from a link we email them.",
   "author": {
     "name": "Getonnet AS",
     "url": "https://gethosted.no"

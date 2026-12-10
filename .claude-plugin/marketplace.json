@@ -1,6 +1,6 @@
 {
   "name": "gethosted",
-  "description": "The gethosted.no plugin for Claude Code.",
+  "description": "The GetHosted plugin for Claude Code.",
   "owner": {
     "name": "Getonnet AS",
     "url": "https://gethosted.no"
@@ -9,7 +9,7 @@
     {
       "name": "gethosted",
       "source": "./plugins/gethosted",
-      "description": "Check and register domain names, manage DNS and put a web app from GitHub online with gethosted.no."
+      "description": "Check and register domain names, manage DNS and put a web app from GitHub online with GetHosted."
     }
   ]
 }

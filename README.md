@@ -1,4 +1,4 @@
-# gethosted.no for AI agents
+# GetHosted for AI agents
 
 This repository connects AI agents to [gethosted.no](https://gethosted.no). With it, an agent can check and register domain names, change DNS records, and put a web app from a GitHub repository online with Slipp.
 
@@ -18,7 +18,7 @@ It holds:
 | `https://gethosted.no/mcp`        | Yes     | Every tool, acting for one company or person.        |
 | `https://gethosted.no/mcp/public` | No      | Search names, see prices, sign up and read the docs. |
 
-Both use Streamable HTTP. Sign-in is OAuth: when you connect, a gethosted.no page opens, you sign in, pick who the agent works for and press Allow. No client ID or secret is needed.
+Both use Streamable HTTP. Sign-in is OAuth: when you connect, a GetHosted page opens, you sign in, pick who the agent works for and press Allow. No client ID or secret is needed.
 
 The full docs are at [gethosted.no/en/docs/mcp](https://gethosted.no/en/docs/mcp).
 

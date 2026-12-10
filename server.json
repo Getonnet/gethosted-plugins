@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "no.gethosted/gethosted",
-  "title": "gethosted.no",
+  "title": "GetHosted",
   "description": "Check and register domain names, manage DNS and put web apps from GitHub online.",
   "websiteUrl": "https://gethosted.no/en/docs/mcp",
   "repository": {
@@ -15,7 +15,7 @@
       "sizes": ["512x512"]
     }
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",

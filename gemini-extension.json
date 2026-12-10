@@ -1,7 +1,7 @@
 {
   "name": "gethosted",
-  "version": "1.0.0",
-  "description": "Check and register domain names, manage DNS and put a web app from GitHub online with gethosted.no.",
+  "version": "1.0.1",
+  "description": "Check and register domain names, manage DNS and put a web app from GitHub online with GetHosted.",
   "mcpServers": {
     "gethosted": {
       "httpUrl": "https://gethosted.no/mcp"
